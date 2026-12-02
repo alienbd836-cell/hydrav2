@@ -1,0 +1,6 @@
+# All optional — hydra2.py runs on stdlib alone
+# Install these for full mode coverage
+
+scapy>=2.5.0
+cryptography>=41.0.0
+requests>=2.31.0
